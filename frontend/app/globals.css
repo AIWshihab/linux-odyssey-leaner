@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 4%;
+    --foreground: 140 60% 85%;
+    --primary: 142 70% 45%;
+    --primary-foreground: 220 20% 4%;
+    --secondary: 220 15% 15%;
+    --secondary-foreground: 140 60% 85%;
+    --muted: 220 10% 25%;
+    --muted-foreground: 220 10% 60%;
+    --accent: 280 60% 55%;
+    --accent-foreground: 0 0% 100%;
+    --border: 220 10% 20%;
+    --ring: 142 70% 45%;
+    --radius: 0.75rem;
+    --terminal-bg: 220 20% 6%;
+    --terminal-green: 120 60% 50%;
+    --terminal-red: 0 70% 55%;
+    --terminal-yellow: 45 80% 55%;
+    --terminal-blue: 210 70% 55%;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
